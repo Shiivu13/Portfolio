@@ -17,6 +17,17 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "mcpscan",
+    quip: "Your tests pass. Can a model tell your tools apart?",
+    title: "mcpscan: MCP Server Auditor",
+    tags: ["TypeScript", "MCP", "Node.js", "Vitest"],
+    description:
+      "Audits an MCP server the way a model sees it. It connects over the real protocol, reads the tools, resources and prompts, and flags what a model would struggle with: tools it can't tell apart, schemas that validate but accept anything, and descriptions that read like instructions. Eight checks, nineteen rules, and seven of the checks are deterministic. It only calls read-only tools unless you opt in, never hands your credentials to the server under audit, and has CI-friendly exit codes.",
+    githubUrl: "https://github.com/Shiivu13/mcpscan",
+    category: "Dev tools / MCP",
+    year: "2026",
+  },
+  {
     id: "latencyzero",
     quip: "It rewrites slow endpoints, then proves they still work.",
     title: "LatencyZero: Self-Fixing Load Tester",
